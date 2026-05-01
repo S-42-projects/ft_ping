@@ -1,0 +1,9 @@
+
+high-level logic:
+	-	parse args for ipv4 address
+	-	open socket for IMCP protocol
+	-	follow ECHO_REQUEST datagram ping
+	-	build packet: IMCP header, timeval struct, pad bytes
+	-	send the packet(s ?)
+	-	wait for ECHO_RESPONSE
+	-	handle many issues and errors
